@@ -651,3 +651,16 @@ html:not(.js) .section-heading h2::after { width: 56px; }
 @media (max-width: 520px) {
   .marquee-wrap { padding: 18px 0; }
 }
+
+/* ---------- Celular: los botones flotantes no tapan contenido ---------- */
+@media (max-width: 850px) {
+  /* El carrito ya está en el header con su contador */
+  .quick-fab.cart { display: none; }
+  .quick-actions { right: 12px; bottom: 12px; }
+  .quick-fab { width: 50px; height: 50px; }
+  /* En producto ya está el botón "¿Dudas con la talla? Escríbenos" */
+  body:has(#size-form) .quick-actions { display: none; }
+  /* Espacio al final para que el botón de WhatsApp no tape el último contenido */
+  body { padding-bottom: 72px; }
+  .landing > .intro-panel { padding-bottom: 32px; }
+}
