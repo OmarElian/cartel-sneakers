@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/Home/Catalogo", "destination": "/catalogo", "permanent": true },
+    { "source": "/Home/Product/:id", "destination": "/producto?id=:id", "permanent": true },
+    { "source": "/Cart", "destination": "/carrito", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    }
+  ]
+}
